@@ -8,6 +8,18 @@
 <body>
 <x-dc>
 <helmet>
+<title>권수진 · JLL 물류·산업자산 부문 디렉터</title>
+<meta name="description" content="권수진 · JLL 물류·산업자산 부문 디렉터. 물류부동산 임대차·투자자문 전문가." />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="권수진 · JLL 물류·산업자산 부문 디렉터" />
+<meta property="og:description" content="권수진 · JLL 물류·산업자산 부문 디렉터 — 물류부동산 임대차·투자자문 전문가" />
+<meta property="og:image" content="assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="권수진 · JLL 물류·산업자산 부문 디렉터" />
+<meta name="twitter:description" content="물류부동산 임대차·투자자문 전문가" />
+<meta name="twitter:image" content="assets/og-image.png" />
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 <style>
   *{box-sizing:border-box;}
@@ -309,6 +321,7 @@
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   componentDidMount() {
+    document.title = '권수진 · JLL 물류·산업자산 부문 디렉터';
     const u = 'sujin.kwon', d = 'jll.com';
     const addr = u + String.fromCharCode(64) + d;
     document.querySelectorAll('[data-mail]').forEach(function (el) {
