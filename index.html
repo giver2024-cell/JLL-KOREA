@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;}
+  ::selection{background:#E30613;color:#fff;}
+</style>
+</helmet>
+<div style="font-family:'Pretendard',-apple-system,sans-serif;color:#1C2D38;background:#fff;width:100%;overflow-x:hidden;-webkit-font-smoothing:antialiased;">
+
+  <!-- NAV -->
+  <header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.9);backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid #E6EAED;">
+    <div style="max-width:1200px;margin:0 auto;padding:15px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+      <img src="assets/jll-logo-t.png" alt="JLL" style="height:25px;width:auto;display:block;" />
+      <nav style="display:flex;align-items:center;gap:32px;">
+        <a href="#about" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">소개</a>
+        <a href="#expertise" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">전문 분야</a>
+        <a href="#career" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">약력</a>
+        <a href="#book" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">저서</a>
+        <a href="#contact" style="font-size:14.5px;font-weight:600;color:#fff;text-decoration:none;letter-spacing:-0.01em;background:#E30613;padding:9px 20px;border-radius:2px;" style-hover="background:#b80510;">연락처</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section style="display:grid;grid-template-columns:1.04fr 0.96fr;background:#fff;min-height:600px;border-bottom:1px solid #E6EAED;">
+    <div style="padding:84px 6vw 64px;display:flex;flex-direction:column;justify-content:center;color:#16242E;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.22em;color:#E30613;text-transform:uppercase;margin-bottom:26px;">Logistics &amp; Industrial Property</div>
+      <h1 style="margin:0;font-size:72px;line-height:1.02;font-weight:700;letter-spacing:-0.03em;color:#16242E;">권수진</h1>
+      <div style="font-size:27px;font-weight:400;letter-spacing:0.01em;color:#7A8893;margin-top:10px;">Sujin&nbsp;Kwon</div>
+      <div style="width:54px;height:3px;background:#E30613;margin:30px 0 26px;"></div>
+      <p style="margin:0;font-size:20px;font-weight:500;line-height:1.55;color:#16242E;max-width:470px;letter-spacing:-0.01em;">JLL 물류·산업자산 부문 디렉터<br /><span style="color:#7A8893;font-weight:400;font-size:18px;">Director, Logistics &amp; Industrial Property</span></p>
+      <p style="margin:24px 0 0;font-size:16px;line-height:1.7;color:#5A6872;max-width:480px;">물류부동산 임대차·투자자문 전문가. 오피스·리테일·물류 등 부동산 실무 경험과 물류SCM 학문적 전문성을 결합합니다.</p>
+      <div style="margin-top:auto;padding-top:56px;display:flex;align-items:center;gap:26px;">
+        <img src="assets/jll-logo-t.png" alt="JLL" style="height:30px;width:auto;display:block;" />
+        <div style="width:1px;height:24px;background:#D8DEE2;"></div>
+        <span style="font-size:13px;letter-spacing:0.34em;font-weight:400;color:#37454F;">SEE A BRIGHTER WAY</span>
+      </div>
+    </div>
+    <div style="position:relative;min-height:600px;background:#E8EEF2;">
+      <img src="assets/warehouse.png" alt="물류센터" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
+      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,0.92) 0%,rgba(255,255,255,0) 16%);"></div>
+    </div>
+  </section>
+
+  <!-- STAT STRIP -->
+  <section style="background:#fff;border-bottom:1px solid #E6EAED;">
+    <div style="max-width:1200px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(4,1fr);">
+      <div style="padding:38px 24px 38px 0;border-right:1px solid #E6EAED;">
+        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">20<span style="color:#E30613;">+</span></div>
+        <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">년 실무 경험</div>
+      </div>
+      <div style="padding:38px 24px;border-right:1px solid #E6EAED;">
+        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">2020</div>
+        <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">상업·물류부동산 전환</div>
+      </div>
+      <div style="padding:38px 24px;border-right:1px solid #E6EAED;">
+        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">M.S.</div>
+        <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">물류SCM 공학석사</div>
+      </div>
+      <div style="padding:38px 0 38px 24px;">
+        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">2026</div>
+        <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">저서 「물류부동산」 출간</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:#fff;padding:92px 32px;">
+    <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:340px 1fr;gap:72px;align-items:start;">
+      <div style="position:sticky;top:96px;">
+        <div style="width:200px;height:200px;border-radius:50%;overflow:hidden;background:#EAF0F3;border:1px solid #E6EAED;">
+          <img src="assets/headshot-v4.png" alt="권수진" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;" />
+        </div>
+        <div style="margin-top:26px;font-size:21px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">권수진 <span style="font-weight:400;color:#5A6872;font-size:16px;">Sujin Kwon</span></div>
+        <div style="margin-top:6px;font-size:14.5px;color:#5A6872;line-height:1.6;">Director<br />Logistics &amp; Industrial Property, JLL</div>
+        <a href="#" data-mail="1" data-mail-text="1" style="display:inline-block;margin-top:16px;font-size:14.5px;color:#E30613;text-decoration:none;font-weight:500;" style-hover="text-decoration:underline;"></a>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">About</div>
+        <h2 style="margin:14px 0 32px;font-size:34px;line-height:1.25;font-weight:700;letter-spacing:-0.025em;color:#16242E;max-width:680px;">물류부동산 전문가로,<br />20년의 경험을 깊이로 전환하다</h2>
+        <div style="font-size:17px;line-height:1.85;color:#3E4A54;max-width:720px;display:flex;flex-direction:column;gap:20px;">
+          <p style="margin:0;">롯데쇼핑, 미이어윌그룹, 딘타이펑코리아에서 <strong style="color:#16242E;font-weight:600;">CRM 마케팅·판촉·점포개발·임대관리·기획·재무·계열사 경영 컨설팅</strong> 업무를 수행하며 20년 이상의 실무 경험과 네트워크를 구축했습니다.</p>
+          <p style="margin:0;">2020년 상업용·물류부동산 분야로 전문 영역을 확장하여 <strong style="color:#16242E;font-weight:600;">ERA KOREA</strong>와 <strong style="color:#16242E;font-weight:600;">이도</strong>에서 Leasing Management 업무를 수행하였으며, 아주대학교에서 물류SCM 공학석사 학위를 취득하여 물류산업에 대한 전문성을 강화했습니다. 석사학위 논문 「물류센터 등급 부여를 위한 듀얼 인덱스 모형」에서는 물류센터의 가치와 경쟁력을 정량적으로 평가하기 위한 연구를 수행했습니다.</p>
+          <p style="margin:0;">물류센터 임대차(LM)와 투자자문을 중심으로, 자산운용사·투자자·화주기업을 대상으로 시장조사, 임대차 전략 수립 및 투자자문 서비스를 제공하고 있습니다.</p>
+          <p style="margin:0;">최근에는 <strong style="color:#16242E;font-weight:600;">AI 기반 부동산 마케팅 역량</strong>을 접목하여 물류부동산 시장의 변화에 대응하고 있으며, 저서 「물류부동산: 물류는 어디에 머무는가」를 통해 실무 경험에 기반한 가치평가·임대차 전략·투자자문 인사이트를 전하고 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section id="expertise" style="background:#F5F6F7;padding:92px 32px;border-top:1px solid #E6EAED;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Expertise</div>
+      <h2 style="margin:14px 0 48px;font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">전문 분야 &amp; 서비스</h2>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#E6EAED;border:1px solid #E6EAED;">
+        <div style="background:#fff;padding:44px 40px;">
+          <div style="font-size:13px;font-weight:700;color:#E30613;letter-spacing:0.04em;">01</div>
+          <h3 style="margin:16px 0 10px;font-size:21px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">물류 임대차 (LM)</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.7;color:#5A6872;">화주기업과 자산운용사를 연결하는 물류센터 임대차 자문. 임차 수요 분석부터 계약 협상, 임대관리까지 전 과정을 지원합니다.</p>
+        </div>
+        <div style="background:#fff;padding:44px 40px;">
+          <div style="font-size:13px;font-weight:700;color:#E30613;letter-spacing:0.04em;">02</div>
+          <h3 style="margin:16px 0 10px;font-size:21px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">투자자문</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.7;color:#5A6872;">자산운용사·투자자를 대상으로 한 투자자문. 시장·자산 분석에 기반해 임대차 전략과 투자 의사결정을 지원합니다.</p>
+        </div>
+        <div style="background:#fff;padding:44px 40px;">
+          <div style="font-size:13px;font-weight:700;color:#E30613;letter-spacing:0.04em;">03</div>
+          <h3 style="margin:16px 0 10px;font-size:21px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">시장조사 &amp; 전략</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.7;color:#5A6872;">수도권 물류시장 동향 분석과 권역별 수급 진단. 자산운용사·투자자·화주기업을 위한 리서치 기반 임대차·투자 전략을 수립합니다.</p>
+        </div>
+        <div style="background:#fff;padding:44px 40px;">
+          <div style="font-size:13px;font-weight:700;color:#E30613;letter-spacing:0.04em;">04</div>
+          <h3 style="margin:16px 0 10px;font-size:21px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">AI 기반 마케팅</h3>
+          <p style="margin:0;font-size:15.5px;line-height:1.7;color:#5A6872;">AI를 활용한 부동산 마케팅 기획. 시장 변화에 민첩하게 대응하는 데이터 기반 자산 포지셔닝과 커뮤니케이션.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER + CREDENTIALS -->
+  <section id="career" style="background:#fff;padding:92px 32px;color:#16242E;border-top:1px solid #E6EAED;">
+    <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;">
+      <div>
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Career</div>
+        <h2 style="margin:14px 0 44px;font-size:32px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">경력</h2>
+        <div style="position:relative;padding-left:26px;border-left:1px solid #E1E6E9;display:flex;flex-direction:column;gap:34px;">
+          <div style="position:relative;">
+            <div style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#E30613;"></div>
+            <div style="font-size:14px;color:#E30613;font-weight:600;letter-spacing:0.02em;">현재 · JLL</div>
+            <div style="font-size:18px;font-weight:600;margin-top:5px;letter-spacing:-0.01em;">Director, Logistics &amp; Industrial Property</div>
+            <div style="font-size:14.5px;color:#5A6872;margin-top:5px;line-height:1.6;">물류센터 임대차·투자자문, 시장조사 및 투자 전략 수립</div>
+          </div>
+          <div style="position:relative;">
+            <div style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#B7C0C7;"></div>
+            <div style="font-size:14px;color:#8A97A0;font-weight:600;">2022 · ERA KOREA / 이도(구. 코어밸류)</div>
+            <div style="font-size:18px;font-weight:600;margin-top:5px;letter-spacing:-0.01em;">Leasing Management 팀장</div>
+            <div style="font-size:14.5px;color:#5A6872;margin-top:5px;line-height:1.6;">오피스·리테일 등 상업용 부동산 임대차 관리(LM) 및 자문</div>
+          </div>
+          <div style="position:relative;">
+            <div style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#B7C0C7;"></div>
+            <div style="font-size:14px;color:#8A97A0;font-weight:600;">2020 · 전문 영역 전환</div>
+            <div style="font-size:18px;font-weight:600;margin-top:5px;letter-spacing:-0.01em;">상업용·물류부동산 분야 진출</div>
+            <div style="font-size:14.5px;color:#5A6872;margin-top:5px;line-height:1.6;">부동산 실무 경험을 물류부동산 자문 전문성으로 확장</div>
+          </div>
+          <div style="position:relative;">
+            <div style="position:absolute;left:-31px;top:5px;width:9px;height:9px;border-radius:50%;background:#B7C0C7;"></div>
+            <div style="font-size:14px;color:#8A97A0;font-weight:600;">이전 · 롯데쇼핑 / 미이어윌그룹 / 딘타이펑코리아</div>
+            <div style="font-size:18px;font-weight:600;margin-top:5px;letter-spacing:-0.01em;">경영 · 기획 · 마케팅 실무 (20년+)</div>
+            <div style="font-size:14.5px;color:#5A6872;margin-top:5px;line-height:1.6;">CRM 마케팅·판촉·점포개발·임대관리·기획·재무·계열사 경영 컨설팅</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Credentials</div>
+        <h2 style="margin:14px 0 44px;font-size:32px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">학력 &amp; 자격</h2>
+        <div style="display:flex;flex-direction:column;gap:2px;">
+          <div style="background:#F5F6F7;padding:22px 24px;display:flex;justify-content:space-between;gap:20px;align-items:baseline;">
+            <div>
+              <div style="font-size:17px;font-weight:600;letter-spacing:-0.01em;">저서 「물류부동산: 물류는 어디에 머무는가」 출간</div>
+              <div style="font-size:14px;color:#8A97A0;margin-top:4px;">한국지식문화원</div>
+            </div>
+            <div style="font-size:15px;font-weight:700;color:#E30613;white-space:nowrap;">2026</div>
+          </div>
+          <div style="background:#F5F6F7;padding:22px 24px;display:flex;justify-content:space-between;gap:20px;align-items:baseline;">
+            <div>
+              <div style="font-size:17px;font-weight:600;letter-spacing:-0.01em;">AI 활용 부동산 마케팅기획 실무 심화 과정 수료</div>
+              <div style="font-size:14px;color:#8A97A0;margin-top:4px;">한국부동산마케팅협회 (KREMA)</div>
+            </div>
+            <div style="font-size:15px;font-weight:700;color:#E30613;white-space:nowrap;">2026</div>
+          </div>
+          <div style="background:#F5F6F7;padding:22px 24px;display:flex;justify-content:space-between;gap:20px;align-items:baseline;">
+            <div>
+              <div style="font-size:17px;font-weight:600;letter-spacing:-0.01em;">아주대학교 물류SCM 공학석사</div>
+              <div style="font-size:14px;color:#8A97A0;margin-top:4px;">논문 「물류센터 등급 부여를 위한 듀얼 인덱스 모형」</div>
+            </div>
+            <div style="font-size:15px;font-weight:700;color:#E30613;white-space:nowrap;">2024</div>
+          </div>
+          <div style="background:#F5F6F7;padding:22px 24px;display:flex;justify-content:space-between;gap:20px;align-items:baseline;">
+            <div>
+              <div style="font-size:17px;font-weight:600;letter-spacing:-0.01em;">한국경제 물류컨설팅 교육 수료</div>
+            </div>
+            <div style="font-size:15px;font-weight:700;color:#E30613;white-space:nowrap;">2022</div>
+          </div>
+          <div style="background:#F5F6F7;padding:22px 24px;display:flex;justify-content:space-between;gap:20px;align-items:baseline;">
+            <div>
+              <div style="font-size:17px;font-weight:600;letter-spacing:-0.01em;">공인중개사 취득</div>
+            </div>
+            <div style="font-size:15px;font-weight:700;color:#E30613;white-space:nowrap;">2016</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK / PUBLICATION -->
+  <section id="book" style="background:#F5F6F7;padding:92px 32px;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Publication &amp; Research</div>
+      <h2 style="margin:14px 0 48px;font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">저서 &amp; 연구</h2>
+      <div style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center;background:#fff;border:1px solid #E6EAED;padding:48px;">
+        <div style="display:flex;justify-content:center;">
+          <img src="assets/book-cover.png" alt="물류부동산 - 물류는 어디에 머무는가" style="width:100%;max-width:340px;height:auto;display:block;box-shadow:0 24px 50px rgba(22,36,46,0.22);" />
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:600;color:#E30613;letter-spacing:0.06em;">신간 · 2026</div>
+          <h3 style="margin:12px 0 6px;font-size:30px;font-weight:700;letter-spacing:-0.025em;color:#16242E;line-height:1.2;">물류부동산</h3>
+          <div style="font-size:19px;color:#37454F;font-weight:500;">물류는 어디에 머무는가?</div>
+          <div style="font-size:14.5px;color:#8A97A0;margin-top:4px;font-style:italic;">A Short Introduction to Logistics Real Estate</div>
+          <div style="width:48px;height:3px;background:#E30613;margin:24px 0;"></div>
+          <p style="margin:0 0 20px;font-size:16px;line-height:1.8;color:#3E4A54;">실무 현장에서 축적한 경험을 바탕으로 물류부동산의 가치평가, 임대차 전략, 투자자문을 다룬 입문서. 물류가 머무는 공간을 어떻게 읽고 평가할 것인가에 대한 통찰을 담았습니다.</p>
+          <div style="border-top:1px solid #E6EAED;padding-top:22px;">
+            <div style="font-size:13px;font-weight:600;color:#8A97A0;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">석사학위 논문</div>
+            <div style="font-size:16.5px;font-weight:600;color:#16242E;letter-spacing:-0.01em;">물류센터 등급 부여를 위한 듀얼 인덱스 모형</div>
+            <div style="font-size:14px;color:#5A6872;margin-top:3px;font-style:italic;">Dual Index Model for Grading Distribution Centers</div>
+            <div style="font-size:14px;color:#8A97A0;margin-top:6px;">권수진 · 임석철 | 아주대학교 공학대학원, 2024</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:#fff;padding:92px 32px 0;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;padding-bottom:80px;">
+        <div>
+          <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Contact</div>
+          <h2 style="margin:14px 0 22px;font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-0.03em;color:#16242E;">물류부동산,<br />함께 풀어갈 과제가 있다면.</h2>
+          <p style="margin:0 0 30px;font-size:17px;line-height:1.7;color:#5A6872;max-width:440px;">임대차·투자자문 관련 문의를 환영합니다. 자산운용사·투자자·화주기업 모두 편하게 연락 주세요.</p>
+          <a href="#" data-mail="1" data-mail-text="1" data-mail-suffix=" →" style="display:inline-flex;align-items:center;gap:10px;background:#E30613;color:#fff;text-decoration:none;font-size:16px;font-weight:600;padding:15px 28px;border-radius:2px;letter-spacing:-0.01em;" style-hover="background:#b80510;"></a>
+        </div>
+        <div style="background:#F5F6F7;border:1px solid #E6EAED;padding:40px;">
+          <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">권수진 <span style="font-weight:400;color:#5A6872;font-size:15px;">Sujin Kwon</span></div>
+          <div style="font-size:14.5px;color:#5A6872;margin-top:6px;line-height:1.55;">이사 Director / 물류SCM 공학석사<br />Logistics &amp; Industrial Property Service</div>
+          <div style="height:1px;background:#E6EAED;margin:26px 0;"></div>
+          <div style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#37454F;">
+            <div style="display:flex;gap:14px;"><span style="width:54px;color:#8A97A0;font-weight:600;flex-shrink:0;">회사</span><span>존스랑라살 주식회사 (JLL)</span></div>
+            <div style="display:flex;gap:14px;"><span style="width:54px;color:#8A97A0;font-weight:600;flex-shrink:0;">주소</span><span>서울시 영등포구 국제금융로 10,<br />One IFC 32층 07326</span></div>
+            <div style="display:flex;gap:14px;"><span style="width:54px;color:#8A97A0;font-weight:600;flex-shrink:0;">Tel</span><span>+82 2 3704 8888</span></div>
+            <div style="display:flex;gap:14px;"><span style="width:54px;color:#8A97A0;font-weight:600;flex-shrink:0;">Mobile</span><span>+82 10 4968 4029</span></div>
+            <div style="display:flex;gap:14px;"><span style="width:54px;color:#8A97A0;font-weight:600;flex-shrink:0;">Fax</span><span>+82 2 6004 5928</span></div>
+            <div style="display:flex;gap:14px;"><span style="width:54px;color:#8A97A0;font-weight:600;flex-shrink:0;">Email</span><a href="#" data-mail="1" data-mail-text="1" style="color:#E30613;text-decoration:none;" style-hover="text-decoration:underline;"></a></div>
+          </div>
+        </div>
+      </div>
+      <!-- FOOTER -->
+      <div style="border-top:1px solid #E6EAED;padding:32px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:22px;">
+          <img src="assets/jll-logo-t.png" alt="JLL" style="height:26px;width:auto;display:block;" />
+          <div style="width:1px;height:22px;background:#E6EAED;"></div>
+          <span style="font-size:12px;letter-spacing:0.32em;font-weight:400;color:#5A6872;">SEE A BRIGHTER WAY</span>
+        </div>
+        <div style="font-size:13px;color:#8A97A0;">© 2026 Jones Lang LaSalle IP, Inc. · jll.co.kr</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const u = 'sujin.kwon', d = 'jll.com';
+    const addr = u + String.fromCharCode(64) + d;
+    document.querySelectorAll('[data-mail]').forEach(function (el) {
+      el.setAttribute('href', 'mailto:' + addr);
+    });
+    document.querySelectorAll('[data-mail-text]').forEach(function (el) {
+      el.textContent = addr + (el.getAttribute('data-mail-suffix') || '');
+    });
+  }
+}
+</script>
+</body>
+</html>
