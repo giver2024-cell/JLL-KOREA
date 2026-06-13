@@ -14,71 +14,108 @@
   html{scroll-behavior:smooth;}
   body{margin:0;}
   ::selection{background:#E30613;color:#fff;}
+
+  @media (max-width: 768px){
+    .topnav{gap:14px !important;}
+    .nav-link{display:none !important;}
+    .nav-cta{padding:8px 16px !important;font-size:13.5px !important;}
+
+    .hero{grid-template-columns:1fr !important;min-height:auto !important;}
+    .hero-text{padding:46px 26px 40px !important;justify-content:flex-start !important;}
+    .hero-eyebrow{margin-bottom:18px !important;font-size:11.5px !important;letter-spacing:0.16em !important;}
+    .hero-name{font-size:46px !important;}
+    .hero-name-en{font-size:21px !important;margin-top:6px !important;}
+    .hero-rule{margin:22px 0 20px !important;}
+    .hero-title{font-size:18px !important;}
+    .hero-title span{font-size:15px !important;}
+    .hero-desc{font-size:14.5px !important;margin-top:18px !important;}
+    .hero-lock{padding-top:30px !important;gap:18px !important;}
+    .hero-img{min-height:200px !important;}
+    .hero-img-fade{background:linear-gradient(0deg,rgba(255,255,255,0.4) 0%,rgba(255,255,255,0) 40%) !important;}
+
+    .stat-grid{grid-template-columns:repeat(2,1fr) !important;padding:0 22px !important;}
+    .stat-cell{padding:24px 14px !important;}
+    .stat-num{font-size:30px !important;}
+
+    section h2{font-size:27px !important;}
+    .sec-pad{padding:52px 24px !important;}
+    .about-grid{grid-template-columns:1fr !important;gap:30px !important;}
+    .about-photo{position:static !important;}
+    .exp-grid{grid-template-columns:1fr !important;}
+    .exp-grid > div{padding:32px 26px !important;}
+    .career-grid{grid-template-columns:1fr !important;gap:48px !important;}
+    .book-card{grid-template-columns:1fr !important;gap:28px !important;padding:30px 26px !important;}
+    .book-card img{max-width:240px !important;}
+    .contact-pad{padding:52px 24px 0 !important;}
+    .contact-grid{grid-template-columns:1fr !important;gap:36px !important;padding-bottom:52px !important;}
+    .contact-h2{font-size:30px !important;}
+    .footer-row{flex-direction:column !important;align-items:flex-start !important;gap:16px !important;}
+  }
 </style>
 </helmet>
 <div style="font-family:'Pretendard',-apple-system,sans-serif;color:#1C2D38;background:#fff;width:100%;overflow-x:hidden;-webkit-font-smoothing:antialiased;">
 
   <!-- NAV -->
   <header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.9);backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid #E6EAED;">
-    <div style="max-width:1200px;margin:0 auto;padding:15px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <div class="topnav" style="max-width:1200px;margin:0 auto;padding:15px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
       <img src="assets/jll-logo-t.png" alt="JLL" style="height:25px;width:auto;display:block;" />
       <nav style="display:flex;align-items:center;gap:32px;">
-        <a href="#about" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">소개</a>
-        <a href="#expertise" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">전문 분야</a>
-        <a href="#career" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">약력</a>
-        <a href="#book" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">저서</a>
-        <a href="#contact" style="font-size:14.5px;font-weight:600;color:#fff;text-decoration:none;letter-spacing:-0.01em;background:#E30613;padding:9px 20px;border-radius:2px;" style-hover="background:#b80510;">연락처</a>
+        <a class="nav-link" href="#about" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">소개</a>
+        <a class="nav-link" href="#expertise" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">전문 분야</a>
+        <a class="nav-link" href="#career" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">약력</a>
+        <a class="nav-link" href="#book" style="font-size:14.5px;font-weight:500;color:#37454F;text-decoration:none;letter-spacing:-0.01em;" style-hover="color:#E30613;">저서</a>
+        <a class="nav-cta" href="#contact" style="font-size:14.5px;font-weight:600;color:#fff;text-decoration:none;letter-spacing:-0.01em;background:#E30613;padding:9px 20px;border-radius:2px;" style-hover="background:#b80510;">연락처</a>
       </nav>
     </div>
   </header>
 
   <!-- HERO -->
-  <section style="display:grid;grid-template-columns:1.04fr 0.96fr;background:#fff;min-height:600px;border-bottom:1px solid #E6EAED;">
-    <div style="padding:84px 6vw 64px;display:flex;flex-direction:column;justify-content:center;color:#16242E;">
-      <div style="font-size:13px;font-weight:600;letter-spacing:0.22em;color:#E30613;text-transform:uppercase;margin-bottom:26px;">Logistics &amp; Industrial Property</div>
-      <h1 style="margin:0;font-size:72px;line-height:1.02;font-weight:700;letter-spacing:-0.03em;color:#16242E;">권수진</h1>
-      <div style="font-size:27px;font-weight:400;letter-spacing:0.01em;color:#7A8893;margin-top:10px;">Sujin&nbsp;Kwon</div>
-      <div style="width:54px;height:3px;background:#E30613;margin:30px 0 26px;"></div>
-      <p style="margin:0;font-size:20px;font-weight:500;line-height:1.55;color:#16242E;max-width:470px;letter-spacing:-0.01em;">JLL 물류·산업자산 부문 디렉터<br /><span style="color:#7A8893;font-weight:400;font-size:18px;">Director, Logistics &amp; Industrial Property</span></p>
-      <p style="margin:24px 0 0;font-size:16px;line-height:1.7;color:#5A6872;max-width:480px;">물류부동산 임대차·투자자문 전문가. 오피스·리테일·물류 등 부동산 실무 경험과 물류SCM 학문적 전문성을 결합합니다.</p>
-      <div style="margin-top:auto;padding-top:56px;display:flex;align-items:center;gap:26px;">
+  <section class="hero" style="display:grid;grid-template-columns:1.04fr 0.96fr;background:#fff;min-height:600px;border-bottom:1px solid #E6EAED;">
+    <div class="hero-text" style="padding:84px 6vw 64px;display:flex;flex-direction:column;justify-content:center;color:#16242E;">
+      <div class="hero-eyebrow" style="font-size:13px;font-weight:600;letter-spacing:0.22em;color:#E30613;text-transform:uppercase;margin-bottom:26px;">Logistics &amp; Industrial Property</div>
+      <h1 class="hero-name" style="margin:0;font-size:72px;line-height:1.02;font-weight:700;letter-spacing:-0.03em;color:#16242E;">권수진</h1>
+      <div class="hero-name-en" style="font-size:27px;font-weight:400;letter-spacing:0.01em;color:#7A8893;margin-top:10px;">Sujin&nbsp;Kwon</div>
+      <div class="hero-rule" style="width:54px;height:3px;background:#E30613;margin:30px 0 26px;"></div>
+      <p class="hero-title" style="margin:0;font-size:20px;font-weight:500;line-height:1.55;color:#16242E;max-width:470px;letter-spacing:-0.01em;">JLL 물류·산업자산 부문 디렉터<br /><span style="color:#7A8893;font-weight:400;font-size:18px;">Director, Logistics &amp; Industrial Property</span></p>
+      <p class="hero-desc" style="margin:24px 0 0;font-size:16px;line-height:1.7;color:#5A6872;max-width:480px;">물류부동산 임대차·투자자문 전문가. 오피스·리테일·물류 등 부동산 실무 경험과 물류SCM 학문적 전문성을 결합합니다.</p>
+      <div class="hero-lock" style="margin-top:auto;padding-top:56px;display:flex;align-items:center;gap:26px;">
         <img src="assets/jll-logo-t.png" alt="JLL" style="height:30px;width:auto;display:block;" />
         <div style="width:1px;height:24px;background:#D8DEE2;"></div>
         <span style="font-size:13px;letter-spacing:0.34em;font-weight:400;color:#37454F;">SEE A BRIGHTER WAY</span>
       </div>
     </div>
-    <div style="position:relative;min-height:600px;background:#E8EEF2;">
+    <div class="hero-img" style="position:relative;min-height:600px;background:#E8EEF2;">
       <img src="assets/warehouse.png" alt="물류센터" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,0.92) 0%,rgba(255,255,255,0) 16%);"></div>
+      <div class="hero-img-fade" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,0.92) 0%,rgba(255,255,255,0) 16%);"></div>
     </div>
   </section>
 
   <!-- STAT STRIP -->
   <section style="background:#fff;border-bottom:1px solid #E6EAED;">
-    <div style="max-width:1200px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(4,1fr);">
-      <div style="padding:38px 24px 38px 0;border-right:1px solid #E6EAED;">
-        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">20<span style="color:#E30613;">+</span></div>
+    <div class="stat-grid" style="max-width:1200px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(4,1fr);">
+      <div class="stat-cell" style="padding:38px 24px 38px 0;border-right:1px solid #E6EAED;">
+        <div class="stat-num" style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">20<span style="color:#E30613;">+</span></div>
         <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">년 실무 경험</div>
       </div>
-      <div style="padding:38px 24px;border-right:1px solid #E6EAED;">
-        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">2020</div>
+      <div class="stat-cell" style="padding:38px 24px;border-right:1px solid #E6EAED;">
+        <div class="stat-num" style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">2020</div>
         <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">상업·물류부동산 전환</div>
       </div>
-      <div style="padding:38px 24px;border-right:1px solid #E6EAED;">
-        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">M.S.</div>
+      <div class="stat-cell" style="padding:38px 24px;border-right:1px solid #E6EAED;">
+        <div class="stat-num" style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">M.S.</div>
         <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">물류SCM 공학석사</div>
       </div>
-      <div style="padding:38px 0 38px 24px;">
-        <div style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">2026</div>
+      <div class="stat-cell" style="padding:38px 0 38px 24px;">
+        <div class="stat-num" style="font-size:40px;font-weight:700;letter-spacing:-0.03em;color:#16242E;">2026</div>
         <div style="font-size:14.5px;color:#5A6872;margin-top:6px;">저서 「물류부동산」 출간</div>
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
-  <section id="about" style="background:#fff;padding:92px 32px;">
-    <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:340px 1fr;gap:72px;align-items:start;">
-      <div style="position:sticky;top:96px;">
+  <section id="about" class="sec-pad" style="background:#fff;padding:92px 32px;scroll-margin-top:64px;">
+    <div class="about-grid" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:340px 1fr;gap:72px;align-items:start;">
+      <div class="about-photo" style="position:sticky;top:96px;">
         <div style="width:200px;height:200px;border-radius:50%;overflow:hidden;background:#EAF0F3;border:1px solid #E6EAED;">
           <img src="assets/headshot-v4.png" alt="권수진" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;" />
         </div>
@@ -100,11 +137,11 @@
   </section>
 
   <!-- EXPERTISE -->
-  <section id="expertise" style="background:#F5F6F7;padding:92px 32px;border-top:1px solid #E6EAED;">
+  <section id="expertise" class="sec-pad" style="background:#F5F6F7;padding:92px 32px;border-top:1px solid #E6EAED;">
     <div style="max-width:1200px;margin:0 auto;">
       <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Expertise</div>
       <h2 style="margin:14px 0 48px;font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">전문 분야 &amp; 서비스</h2>
-      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#E6EAED;border:1px solid #E6EAED;">
+      <div class="exp-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#E6EAED;border:1px solid #E6EAED;">
         <div style="background:#fff;padding:44px 40px;">
           <div style="font-size:13px;font-weight:700;color:#E30613;letter-spacing:0.04em;">01</div>
           <h3 style="margin:16px 0 10px;font-size:21px;font-weight:700;letter-spacing:-0.02em;color:#16242E;">물류 임대차 (LM)</h3>
@@ -130,8 +167,8 @@
   </section>
 
   <!-- CAREER + CREDENTIALS -->
-  <section id="career" style="background:#fff;padding:92px 32px;color:#16242E;border-top:1px solid #E6EAED;">
-    <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;">
+  <section id="career" class="sec-pad" style="background:#fff;padding:92px 32px;color:#16242E;border-top:1px solid #E6EAED;">
+    <div class="career-grid" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;">
       <div>
         <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Career</div>
         <h2 style="margin:14px 0 44px;font-size:32px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">경력</h2>
@@ -205,11 +242,11 @@
   </section>
 
   <!-- BOOK / PUBLICATION -->
-  <section id="book" style="background:#F5F6F7;padding:92px 32px;">
+  <section id="book" class="sec-pad" style="background:#F5F6F7;padding:92px 32px;">
     <div style="max-width:1200px;margin:0 auto;">
       <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Publication &amp; Research</div>
       <h2 style="margin:14px 0 48px;font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-0.025em;color:#16242E;">저서 &amp; 연구</h2>
-      <div style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center;background:#fff;border:1px solid #E6EAED;padding:48px;">
+      <div class="book-card" style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center;background:#fff;border:1px solid #E6EAED;padding:48px;">
         <div style="display:flex;justify-content:center;">
           <img src="assets/book-cover.png" alt="물류부동산 - 물류는 어디에 머무는가" style="width:100%;max-width:340px;height:auto;display:block;box-shadow:0 24px 50px rgba(22,36,46,0.22);" />
         </div>
@@ -232,12 +269,12 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" style="background:#fff;padding:92px 32px 0;">
+  <section id="contact" class="contact-pad" style="background:#fff;padding:92px 32px 0;">
     <div style="max-width:1200px;margin:0 auto;">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;padding-bottom:80px;">
+      <div class="contact-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;padding-bottom:80px;">
         <div>
           <div style="font-size:13px;font-weight:600;letter-spacing:0.2em;color:#E30613;text-transform:uppercase;">Contact</div>
-          <h2 style="margin:14px 0 22px;font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-0.03em;color:#16242E;">물류부동산,<br />함께 풀어갈 과제가 있다면.</h2>
+          <h2 class="contact-h2" style="margin:14px 0 22px;font-size:40px;line-height:1.12;font-weight:700;letter-spacing:-0.03em;color:#16242E;">물류부동산,<br />함께 풀어갈 과제가 있다면.</h2>
           <p style="margin:0 0 30px;font-size:17px;line-height:1.7;color:#5A6872;max-width:440px;">임대차·투자자문 관련 문의를 환영합니다. 자산운용사·투자자·화주기업 모두 편하게 연락 주세요.</p>
           <a href="#" data-mail="1" data-mail-text="1" data-mail-suffix=" →" style="display:inline-flex;align-items:center;gap:10px;background:#E30613;color:#fff;text-decoration:none;font-size:16px;font-weight:600;padding:15px 28px;border-radius:2px;letter-spacing:-0.01em;" style-hover="background:#b80510;"></a>
         </div>
@@ -256,7 +293,7 @@
         </div>
       </div>
       <!-- FOOTER -->
-      <div style="border-top:1px solid #E6EAED;padding:32px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+      <div class="footer-row" style="border-top:1px solid #E6EAED;padding:32px 0;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
         <div style="display:flex;align-items:center;gap:22px;">
           <img src="assets/jll-logo-t.png" alt="JLL" style="height:26px;width:auto;display:block;" />
           <div style="width:1px;height:22px;background:#E6EAED;"></div>
